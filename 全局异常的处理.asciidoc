@@ -1,0 +1,11 @@
+@RestControllerAdvice
+public class GobalExceptionHandler {
+    @ExceptionHandler
+    public String handle(Exception exception) {
+        //数学异常
+        if(exception instanceof ArithmeticException){
+            return "数字异常";
+        }
+        return "未处理的异常";
+    }
+}
